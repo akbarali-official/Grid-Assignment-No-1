@@ -1,0 +1,153 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+    font-family: 'Montserrat', sans-serif;
+}
+body {
+    background-color: aqua;
+    color: tomato;
+}
+.top-info {
+    background-color: black;
+    color: white;
+    padding: 10px 0;
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+}
+.navbar {
+    background-color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding : 20px 40px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.8);
+}
+. logo {
+    font-size: 24px;
+    font-weight: 700;
+    color:brown;
+}
+. navbar nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #f7f7f7;
+    position: relaive;
+}
+.navabr nav a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background-color: tomato;
+    left: 0;
+    bottom: -5px;
+    transition: .3s;
+}
+.navbar nav a: hover::after {
+    width : 100%;
+}
+.hero {
+    height: 80vh;
+    background: linear-gradient (rgba(11, 79, 108, .6), rgba(11, 79, 108, .6));
+    display: flex;
+    align-items: center;
+    padding: 0 60px;
+    color:aliceblue
+}
+.hero h1 {
+    font-size: 48px;
+    
+}
+.hero button {
+    margin-top: 20px;
+    padding: 14px 30px;
+    border: none;
+    background-color: violet;
+    font-weight: 600;
+    color:blueviolet
+}
+.about {
+    padding: 60px 80px;
+    text-align: center;
+}
+.about boxes {
+    display: flex;
+    gap: 25px;
+    margin-top: 40px;
+    justify-content: center;
+}
+.about-cards {
+    background-color: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.8);
+    transition: .3s;
+}
+.about-cards: :hover {
+    transform: translateY (-10px)
+}
+.academic-cards {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    margin-top: 40px;
+}
+.card {
+    background-color: yellowgreen;
+    padding: 30px;
+    width: 260px;
+    border-radius: 8px;
+
+}
+.admission {
+    background-color: lightgray;
+    color:rgba(11, 79, 108, .6);
+    padding: 70px 80px;
+    text-align: center;
+}
+.admission-steps {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 40px;;
+}
+.step{
+    background-color: violet;
+    color:white;
+    padding: 25px;
+    width: 220px;
+    font-weight: 600px;
+    border-radius: 8px;
+}
+.contact {
+    padding: 60px 80px;
+    text-align: center;;
+}
+form{
+    max-width: 500px;
+    margin: auto;;
+}
+.form-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+input, textarea {
+    width: 100%;
+    padding: 15px;
+}
+form button {
+    width: 100%;
+    background-color: chocolate;
+    color:aqua;
+    border: none;
+    padding: 15px;
+}
+.footer {
+    background-color: #062f42;
+    color:aqua;
+    text-align: center;
+    padding: 20px;
+}
